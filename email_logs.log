@@ -1,0 +1,2077 @@
+2026-03-03 11:32:40,447 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-03 11:32:40,448 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-03 11:32:40,449 - EmailService - INFO - Using TLS: True
+2026-03-03 11:32:40,450 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-03 11:32:40,451 - EmailService - INFO - Preparing email message...
+2026-03-03 11:32:40,452 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-03 11:32:40,453 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260303-18A1BE
+2026-03-03 11:32:40,955 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-03 11:32:42,307 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-03 11:32:42,307 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-03 11:32:42,308 - EmailService - INFO - Using TLS: True
+2026-03-03 11:32:42,309 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-03 11:32:42,310 - EmailService - INFO - Preparing email message...
+2026-03-03 11:32:42,310 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-03 11:32:42,311 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260303-69C2F9
+2026-03-03 11:32:42,328 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-03 11:32:43,738 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-03 11:32:45,064 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-04 15:04:57,263 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-04 15:04:57,267 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-04 15:04:57,267 - EmailService - INFO - Using TLS: True
+2026-03-04 15:04:57,268 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-04 15:04:57,268 - EmailService - INFO - Preparing email message...
+2026-03-04 15:04:57,268 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-04 15:04:57,268 - EmailService - INFO -   - Subject: Approval Required: 2 Spare Parts Demands
+2026-03-04 15:04:57,762 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-04 15:05:19,827 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:02:37,349 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:02:37,354 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:02:37,354 - EmailService - INFO - Using TLS: True
+2026-03-05 12:02:37,356 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:02:37,359 - EmailService - INFO - Preparing email message...
+2026-03-05 12:02:37,360 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:02:37,364 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 12:02:37,792 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:02:40,676 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:12:04,738 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:12:04,740 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:12:04,741 - EmailService - INFO - Using TLS: True
+2026-03-05 12:12:04,741 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:12:04,742 - EmailService - INFO - Preparing email message...
+2026-03-05 12:12:04,743 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:12:04,744 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 12:12:05,182 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:12:07,053 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:15:39,336 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:15:39,338 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:15:39,339 - EmailService - INFO - Using TLS: True
+2026-03-05 12:15:39,340 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:15:39,340 - EmailService - INFO - Preparing email message...
+2026-03-05 12:15:39,342 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:15:39,342 - EmailService - INFO -   - Subject: Approval Required: 2 Spare Parts Demands
+2026-03-05 12:15:39,420 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:15:41,320 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:20:17,608 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:20:17,609 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:20:17,609 - EmailService - INFO - Using TLS: True
+2026-03-05 12:20:17,609 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:20:17,609 - EmailService - INFO - Preparing email message...
+2026-03-05 12:20:17,610 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:20:17,610 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260302-63C11B
+2026-03-05 12:20:17,724 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:20:19,830 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:22:55,283 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:22:55,284 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:22:55,284 - EmailService - INFO - Using TLS: True
+2026-03-05 12:22:55,284 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:22:55,284 - EmailService - INFO - Preparing email message...
+2026-03-05 12:22:55,285 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:22:55,285 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260302-63C11B
+2026-03-05 12:22:55,295 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:22:57,141 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:25:20,119 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:25:20,120 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:25:20,121 - EmailService - INFO - Using TLS: True
+2026-03-05 12:25:20,121 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:25:20,122 - EmailService - INFO - Preparing email message...
+2026-03-05 12:25:20,123 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:25:20,123 - EmailService - INFO -   - Subject: Approval Required: 2 Spare Parts Demands
+2026-03-05 12:25:20,200 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:25:22,145 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:31:35,265 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:31:35,267 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:31:35,268 - EmailService - INFO - Using TLS: True
+2026-03-05 12:31:35,268 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:31:35,269 - EmailService - INFO - Preparing email message...
+2026-03-05 12:31:35,270 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:31:35,271 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 12:31:35,352 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:31:37,421 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:31:38,458 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:31:38,460 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:31:38,462 - EmailService - INFO - Using TLS: True
+2026-03-05 12:31:38,463 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:31:38,464 - EmailService - INFO - Preparing email message...
+2026-03-05 12:31:38,465 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:31:38,466 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-6B4BD9-A
+2026-03-05 12:31:38,487 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:31:40,211 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:31:41,221 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:31:41,222 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:31:41,222 - EmailService - INFO - Using TLS: True
+2026-03-05 12:31:41,222 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:31:41,223 - EmailService - INFO - Preparing email message...
+2026-03-05 12:31:41,223 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:31:41,223 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-6B4BD9-A
+2026-03-05 12:31:41,233 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:31:42,814 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:31:43,825 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:31:43,825 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:31:43,825 - EmailService - INFO - Using TLS: True
+2026-03-05 12:31:43,826 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:31:43,826 - EmailService - INFO - Preparing email message...
+2026-03-05 12:31:43,826 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:31:43,826 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-6B4BD9-A
+2026-03-05 12:31:43,830 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:31:45,681 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:31:46,695 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:31:46,695 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:31:46,696 - EmailService - INFO - Using TLS: True
+2026-03-05 12:31:46,696 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:31:46,696 - EmailService - INFO - Preparing email message...
+2026-03-05 12:31:46,697 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:31:46,697 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-6B4BD9-A
+2026-03-05 12:31:46,704 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:31:48,562 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:31:49,573 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:31:49,574 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:31:49,575 - EmailService - INFO - Using TLS: True
+2026-03-05 12:31:49,576 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:31:49,576 - EmailService - INFO - Preparing email message...
+2026-03-05 12:31:49,576 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:31:49,577 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-6B4BD9-A
+2026-03-05 12:31:49,593 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:33:18,736 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:33:18,737 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:33:18,738 - EmailService - INFO - Using TLS: True
+2026-03-05 12:33:18,739 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:33:18,739 - EmailService - INFO - Preparing email message...
+2026-03-05 12:33:18,740 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:33:18,740 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 12:33:18,813 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:33:20,796 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:34:20,881 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:34:20,881 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:34:20,882 - EmailService - INFO - Using TLS: True
+2026-03-05 12:34:20,882 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:34:20,882 - EmailService - INFO - Preparing email message...
+2026-03-05 12:34:20,883 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:34:20,883 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-D849E6-A
+2026-03-05 12:34:20,898 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:34:22,615 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:35:22,708 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:35:22,708 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:35:22,708 - EmailService - INFO - Using TLS: True
+2026-03-05 12:35:22,709 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:35:22,709 - EmailService - INFO - Preparing email message...
+2026-03-05 12:35:22,709 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:35:22,710 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-D849E6-A
+2026-03-05 12:35:22,721 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:35:24,829 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:37:07,305 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:37:07,306 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:37:07,306 - EmailService - INFO - Using TLS: True
+2026-03-05 12:37:07,307 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:37:07,307 - EmailService - INFO - Preparing email message...
+2026-03-05 12:37:07,307 - EmailService - INFO -   - To: test@test.test
+2026-03-05 12:37:07,308 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260305-D849E6-A
+2026-03-05 12:37:07,329 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:37:09,276 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:37:09,284 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:37:09,285 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:37:09,286 - EmailService - INFO - Using TLS: True
+2026-03-05 12:37:09,286 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:37:09,287 - EmailService - INFO - Preparing email message...
+2026-03-05 12:37:09,287 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 12:37:09,288 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-D849E6-A
+2026-03-05 12:37:09,304 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:37:11,119 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:37:57,298 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:37:57,299 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:37:57,300 - EmailService - INFO - Using TLS: True
+2026-03-05 12:37:57,301 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:37:57,302 - EmailService - INFO - Preparing email message...
+2026-03-05 12:37:57,303 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:37:57,304 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 12:37:57,352 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:37:59,169 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:38:59,244 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:38:59,245 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:38:59,245 - EmailService - INFO - Using TLS: True
+2026-03-05 12:38:59,245 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:38:59,246 - EmailService - INFO - Preparing email message...
+2026-03-05 12:38:59,246 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:38:59,246 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-4E8BDB-A
+2026-03-05 12:38:59,256 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:39:01,346 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:39:54,504 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:39:54,505 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:39:54,505 - EmailService - INFO - Using TLS: True
+2026-03-05 12:39:54,506 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:39:54,506 - EmailService - INFO - Preparing email message...
+2026-03-05 12:39:54,506 - EmailService - INFO -   - To: test@test.test
+2026-03-05 12:39:54,506 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260305-4E8BDB-A
+2026-03-05 12:39:54,516 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:39:56,799 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:39:56,803 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:39:56,804 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:39:56,805 - EmailService - INFO - Using TLS: True
+2026-03-05 12:39:56,805 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:39:56,806 - EmailService - INFO - Preparing email message...
+2026-03-05 12:39:56,806 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 12:39:56,807 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-4E8BDB-A
+2026-03-05 12:39:56,820 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:39:58,681 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:48:09,096 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:48:09,098 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:48:09,098 - EmailService - INFO - Using TLS: True
+2026-03-05 12:48:09,099 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:48:09,100 - EmailService - INFO - Preparing email message...
+2026-03-05 12:48:09,101 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:48:09,101 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 12:48:09,159 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:48:11,198 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:49:11,267 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:49:11,269 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:49:11,269 - EmailService - INFO - Using TLS: True
+2026-03-05 12:49:11,269 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:49:11,270 - EmailService - INFO - Preparing email message...
+2026-03-05 12:49:11,270 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:49:11,271 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-A68C57-A
+2026-03-05 12:49:11,283 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:49:13,084 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:50:00,340 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:50:00,341 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:50:00,341 - EmailService - INFO - Using TLS: True
+2026-03-05 12:50:00,342 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:50:00,342 - EmailService - INFO - Preparing email message...
+2026-03-05 12:50:00,342 - EmailService - INFO -   - To: test@test.test
+2026-03-05 12:50:00,343 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260305-A68C57-A
+2026-03-05 12:50:00,354 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:50:02,685 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:50:02,698 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:50:02,700 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:50:02,700 - EmailService - INFO - Using TLS: True
+2026-03-05 12:50:02,701 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:50:02,701 - EmailService - INFO - Preparing email message...
+2026-03-05 12:50:02,701 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 12:50:02,702 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-A68C57-A
+2026-03-05 12:50:02,720 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:50:04,430 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:54:08,679 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:54:08,682 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:54:08,683 - EmailService - INFO - Using TLS: True
+2026-03-05 12:54:08,684 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:54:08,685 - EmailService - INFO - Preparing email message...
+2026-03-05 12:54:08,687 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:54:08,703 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 12:54:08,790 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:54:10,796 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:55:10,881 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:55:10,882 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:55:10,882 - EmailService - INFO - Using TLS: True
+2026-03-05 12:55:10,883 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:55:10,884 - EmailService - INFO - Preparing email message...
+2026-03-05 12:55:10,884 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 12:55:10,885 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-D2DF79-A
+2026-03-05 12:55:10,899 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:55:12,670 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:55:31,761 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:55:31,762 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:55:31,762 - EmailService - INFO - Using TLS: True
+2026-03-05 12:55:31,762 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:55:31,763 - EmailService - INFO - Preparing email message...
+2026-03-05 12:55:31,763 - EmailService - INFO -   - To: test@test.test
+2026-03-05 12:55:31,763 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260305-D2DF79-A
+2026-03-05 12:55:31,780 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:55:33,549 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 12:55:33,557 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 12:55:33,558 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 12:55:33,558 - EmailService - INFO - Using TLS: True
+2026-03-05 12:55:33,559 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 12:55:33,559 - EmailService - INFO - Preparing email message...
+2026-03-05 12:55:33,559 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 12:55:33,559 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-D2DF79-A
+2026-03-05 12:55:33,570 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 12:55:35,349 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:04:22,658 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:04:22,659 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:04:22,660 - EmailService - INFO - Using TLS: True
+2026-03-05 13:04:22,660 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:04:22,661 - EmailService - INFO - Preparing email message...
+2026-03-05 13:04:22,662 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:04:22,662 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 13:04:22,745 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:04:25,251 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:05:25,324 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:05:25,325 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:05:25,325 - EmailService - INFO - Using TLS: True
+2026-03-05 13:05:25,326 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:05:25,326 - EmailService - INFO - Preparing email message...
+2026-03-05 13:05:25,326 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:05:25,326 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-996DE0-A
+2026-03-05 13:05:25,341 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:05:27,502 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:05:49,938 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:05:49,939 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:05:49,939 - EmailService - INFO - Using TLS: True
+2026-03-05 13:05:49,940 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:05:49,940 - EmailService - INFO - Preparing email message...
+2026-03-05 13:05:49,940 - EmailService - INFO -   - To: test@test.test
+2026-03-05 13:05:49,940 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260305-996DE0-A
+2026-03-05 13:05:49,958 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:05:51,930 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:05:51,937 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:05:51,937 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:05:51,938 - EmailService - INFO - Using TLS: True
+2026-03-05 13:05:51,938 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:05:51,939 - EmailService - INFO - Preparing email message...
+2026-03-05 13:05:51,939 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 13:05:51,940 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-996DE0-A
+2026-03-05 13:05:51,952 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:05:53,910 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:15:03,097 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:15:03,098 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:15:03,099 - EmailService - INFO - Using TLS: True
+2026-03-05 13:15:03,100 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:15:03,100 - EmailService - INFO - Preparing email message...
+2026-03-05 13:15:03,101 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:15:03,102 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 13:15:03,170 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:15:05,263 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:16:05,335 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:16:05,337 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:16:05,337 - EmailService - INFO - Using TLS: True
+2026-03-05 13:16:05,337 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:16:05,338 - EmailService - INFO - Preparing email message...
+2026-03-05 13:16:05,338 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:16:05,338 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-663F78-A
+2026-03-05 13:16:05,353 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:16:07,545 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:16:30,946 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:16:30,946 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:16:30,947 - EmailService - INFO - Using TLS: True
+2026-03-05 13:16:30,947 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:16:30,947 - EmailService - INFO - Preparing email message...
+2026-03-05 13:16:30,948 - EmailService - INFO -   - To: test@test.test
+2026-03-05 13:16:30,948 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260305-663F78-A
+2026-03-05 13:16:30,963 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:16:32,834 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:16:32,843 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:16:32,844 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:16:32,845 - EmailService - INFO - Using TLS: True
+2026-03-05 13:16:32,845 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:16:32,846 - EmailService - INFO - Preparing email message...
+2026-03-05 13:16:32,847 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 13:16:32,847 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-663F78-A
+2026-03-05 13:16:32,859 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:16:34,493 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:17:34,555 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:17:34,555 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:17:34,555 - EmailService - INFO - Using TLS: True
+2026-03-05 13:17:34,556 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:17:34,556 - EmailService - INFO - Preparing email message...
+2026-03-05 13:17:34,556 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 13:17:34,556 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-663F78-A
+2026-03-05 13:17:34,572 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:17:36,520 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:18:36,605 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:18:36,605 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:18:36,606 - EmailService - INFO - Using TLS: True
+2026-03-05 13:18:36,607 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:18:36,608 - EmailService - INFO - Preparing email message...
+2026-03-05 13:18:36,609 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 13:18:36,612 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-663F78-A
+2026-03-05 13:18:36,675 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:18:38,710 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:19:09,279 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:19:09,279 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:19:09,280 - EmailService - INFO - Using TLS: True
+2026-03-05 13:19:09,281 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:19:09,282 - EmailService - INFO - Preparing email message...
+2026-03-05 13:19:09,283 - EmailService - INFO -   - To: test@test.test
+2026-03-05 13:19:09,284 - EmailService - INFO -   - Subject: Parts Ready for Pickup: Demand DEM-20260305-663F78-A
+2026-03-05 13:19:09,322 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:19:11,276 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:22:01,112 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:22:01,113 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:22:01,113 - EmailService - INFO - Using TLS: True
+2026-03-05 13:22:01,114 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:22:01,114 - EmailService - INFO - Preparing email message...
+2026-03-05 13:22:01,115 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:22:01,116 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 13:22:01,158 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:22:03,193 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:23:03,256 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:23:03,257 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:23:03,258 - EmailService - INFO - Using TLS: True
+2026-03-05 13:23:03,258 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:23:03,258 - EmailService - INFO - Preparing email message...
+2026-03-05 13:23:03,258 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:23:03,259 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-2D3DE9-A
+2026-03-05 13:23:03,272 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:23:05,371 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:23:31,816 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:23:31,816 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:23:31,817 - EmailService - INFO - Using TLS: True
+2026-03-05 13:23:31,817 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:23:31,817 - EmailService - INFO - Preparing email message...
+2026-03-05 13:23:31,817 - EmailService - INFO -   - To: test@test.test
+2026-03-05 13:23:31,818 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260305-2D3DE9-A
+2026-03-05 13:23:31,827 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:23:33,654 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:23:33,662 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:23:33,663 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:23:33,664 - EmailService - INFO - Using TLS: True
+2026-03-05 13:23:33,664 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:23:33,665 - EmailService - INFO - Preparing email message...
+2026-03-05 13:23:33,665 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 13:23:33,666 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-2D3DE9-A
+2026-03-05 13:23:33,678 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:23:35,662 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:24:35,727 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:24:35,728 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:24:35,728 - EmailService - INFO - Using TLS: True
+2026-03-05 13:24:35,728 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:24:35,729 - EmailService - INFO - Preparing email message...
+2026-03-05 13:24:35,729 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 13:24:35,729 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-2D3DE9-A
+2026-03-05 13:24:35,740 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:24:37,677 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:25:26,525 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:25:26,526 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:25:26,526 - EmailService - INFO - Using TLS: True
+2026-03-05 13:25:26,527 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:25:26,528 - EmailService - INFO - Preparing email message...
+2026-03-05 13:25:26,529 - EmailService - INFO -   - To: test@test.test
+2026-03-05 13:25:26,530 - EmailService - INFO -   - Subject: Demand REJECTED: DEM-20260305-2D3DE9-A
+2026-03-05 13:25:26,584 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:25:28,779 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:31:22,394 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:31:22,397 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:31:22,398 - EmailService - INFO - Using TLS: True
+2026-03-05 13:31:22,398 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:31:22,399 - EmailService - INFO - Preparing email message...
+2026-03-05 13:31:22,400 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:31:22,401 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 13:31:22,490 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:31:24,745 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:31:24,746 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:31:24,746 - EmailService - INFO - Using TLS: True
+2026-03-05 13:31:24,747 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:31:24,748 - EmailService - INFO - Preparing email message...
+2026-03-05 13:31:24,749 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:31:24,749 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-05 13:31:24,781 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:31:25,419 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:31:26,819 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:32:25,537 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:32:25,537 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:32:25,537 - EmailService - INFO - Using TLS: True
+2026-03-05 13:32:25,538 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:32:25,538 - EmailService - INFO - Preparing email message...
+2026-03-05 13:32:25,538 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:32:25,538 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-4A49CE-A
+2026-03-05 13:32:25,550 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:32:26,887 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:32:26,888 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:32:26,888 - EmailService - INFO - Using TLS: True
+2026-03-05 13:32:26,888 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:32:26,889 - EmailService - INFO - Preparing email message...
+2026-03-05 13:32:26,889 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:32:26,889 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-8B6DB6-A
+2026-03-05 13:32:26,894 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:32:27,283 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:32:28,636 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:33:23,466 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:33:23,466 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:33:23,466 - EmailService - INFO - Using TLS: True
+2026-03-05 13:33:23,467 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:33:23,467 - EmailService - INFO - Preparing email message...
+2026-03-05 13:33:23,467 - EmailService - INFO -   - To: test@test.test
+2026-03-05 13:33:23,468 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260305-8B6DB6-A
+2026-03-05 13:33:23,487 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:33:25,549 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:33:25,556 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:33:25,557 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:33:25,557 - EmailService - INFO - Using TLS: True
+2026-03-05 13:33:25,558 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:33:25,558 - EmailService - INFO - Preparing email message...
+2026-03-05 13:33:25,559 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 13:33:25,560 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-8B6DB6-A
+2026-03-05 13:33:25,570 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:33:27,222 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:33:27,366 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:33:27,367 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:33:27,368 - EmailService - INFO - Using TLS: True
+2026-03-05 13:33:27,368 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:33:27,369 - EmailService - INFO - Preparing email message...
+2026-03-05 13:33:27,369 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:33:27,369 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-4A49CE-A
+2026-03-05 13:33:27,379 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:33:29,147 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:34:27,278 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:34:27,278 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:34:27,279 - EmailService - INFO - Using TLS: True
+2026-03-05 13:34:27,279 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:34:27,279 - EmailService - INFO - Preparing email message...
+2026-03-05 13:34:27,279 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-05 13:34:27,279 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260305-8B6DB6-A
+2026-03-05 13:34:27,293 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:34:29,016 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:34:29,227 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:34:29,229 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:34:29,229 - EmailService - INFO - Using TLS: True
+2026-03-05 13:34:29,230 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:34:29,231 - EmailService - INFO - Preparing email message...
+2026-03-05 13:34:29,232 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:34:29,232 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-4A49CE-A
+2026-03-05 13:34:29,242 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:34:31,302 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:35:09,626 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:35:09,627 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:35:09,628 - EmailService - INFO - Using TLS: True
+2026-03-05 13:35:09,628 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:35:09,629 - EmailService - INFO - Preparing email message...
+2026-03-05 13:35:09,630 - EmailService - INFO -   - To: test@test.test
+2026-03-05 13:35:09,631 - EmailService - INFO -   - Subject: Demand REJECTED by Stock Agent: DEM-20260305-8B6DB6-A
+2026-03-05 13:35:09,675 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:35:12,481 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:35:31,386 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:35:31,386 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:35:31,386 - EmailService - INFO - Using TLS: True
+2026-03-05 13:35:31,387 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:35:31,387 - EmailService - INFO - Preparing email message...
+2026-03-05 13:35:31,388 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:35:31,388 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-4A49CE-A
+2026-03-05 13:35:31,398 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:35:33,832 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:36:33,888 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:36:33,888 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:36:33,889 - EmailService - INFO - Using TLS: True
+2026-03-05 13:36:33,889 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:36:33,889 - EmailService - INFO - Preparing email message...
+2026-03-05 13:36:33,889 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:36:33,890 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-4A49CE-A
+2026-03-05 13:36:33,902 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:36:35,656 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-05 13:37:35,734 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-05 13:37:35,734 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-05 13:37:35,734 - EmailService - INFO - Using TLS: True
+2026-03-05 13:37:35,735 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-05 13:37:35,735 - EmailService - INFO - Preparing email message...
+2026-03-05 13:37:35,735 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-05 13:37:35,735 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260305-4A49CE-A
+2026-03-05 13:37:35,746 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-05 13:37:37,512 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:04:32,634 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:04:32,636 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:04:32,636 - EmailService - INFO - Using TLS: True
+2026-03-06 23:04:32,637 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:04:32,638 - EmailService - INFO - Preparing email message...
+2026-03-06 23:04:32,639 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-06 23:04:32,639 - EmailService - INFO -   - Subject: Approval Required: 3 Spare Parts Demands
+2026-03-06 23:04:33,147 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:04:35,428 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:05:12,591 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:05:12,592 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:05:12,593 - EmailService - INFO - Using TLS: True
+2026-03-06 23:05:12,594 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:05:12,595 - EmailService - INFO - Preparing email message...
+2026-03-06 23:05:12,597 - EmailService - INFO -   - To: maintenancesysteme05@gmail.com
+2026-03-06 23:05:12,601 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260306-FFA2FE-A
+2026-03-06 23:05:12,640 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:05:15,262 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:05:15,279 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:05:15,280 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:05:15,281 - EmailService - INFO - Using TLS: True
+2026-03-06 23:05:15,283 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:05:15,284 - EmailService - INFO - Preparing email message...
+2026-03-06 23:05:15,284 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-06 23:05:15,285 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260306-FFA2FE-A
+2026-03-06 23:05:15,308 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:05:16,891 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:06:17,023 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:06:17,038 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:06:17,042 - EmailService - INFO - Using TLS: True
+2026-03-06 23:06:17,047 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:06:17,049 - EmailService - INFO - Preparing email message...
+2026-03-06 23:06:17,051 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-06 23:06:17,052 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260306-FFA2FE-A
+2026-03-06 23:06:17,084 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:06:18,742 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:07:18,880 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:07:18,895 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:07:18,896 - EmailService - INFO - Using TLS: True
+2026-03-06 23:07:18,897 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:07:18,898 - EmailService - INFO - Preparing email message...
+2026-03-06 23:07:18,899 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-06 23:07:18,900 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260306-FFA2FE-A
+2026-03-06 23:07:18,943 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:07:20,683 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:08:20,753 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:08:20,754 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:08:20,754 - EmailService - INFO - Using TLS: True
+2026-03-06 23:08:20,755 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:08:20,756 - EmailService - INFO - Preparing email message...
+2026-03-06 23:08:20,756 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-06 23:08:20,756 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260306-FFA2FE-A
+2026-03-06 23:08:20,767 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:08:22,406 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:09:22,528 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:09:22,531 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:09:22,543 - EmailService - INFO - Using TLS: True
+2026-03-06 23:09:22,545 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:09:22,547 - EmailService - INFO - Preparing email message...
+2026-03-06 23:09:22,550 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-06 23:09:22,553 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260306-FFA2FE-A
+2026-03-06 23:09:22,581 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:09:24,308 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:09:37,202 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:09:37,203 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:09:37,203 - EmailService - INFO - Using TLS: True
+2026-03-06 23:09:37,204 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:09:37,205 - EmailService - INFO - Preparing email message...
+2026-03-06 23:09:37,206 - EmailService - INFO -   - To: maintenancesysteme05@gmail.com
+2026-03-06 23:09:37,206 - EmailService - INFO -   - Subject: Parts Ready for Pickup: Demand DEM-20260306-FFA2FE-A
+2026-03-06 23:09:37,239 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:09:39,065 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:21:51,393 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:21:51,394 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:21:51,395 - EmailService - INFO - Using TLS: True
+2026-03-06 23:21:51,395 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:21:51,396 - EmailService - INFO - Preparing email message...
+2026-03-06 23:21:51,397 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-06 23:21:51,398 - EmailService - INFO -   - Subject: Approval Required: 1 Spare Parts Demands
+2026-03-06 23:21:51,459 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:21:53,859 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:22:53,964 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:22:53,965 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:22:53,966 - EmailService - INFO - Using TLS: True
+2026-03-06 23:22:53,966 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:22:53,967 - EmailService - INFO - Preparing email message...
+2026-03-06 23:22:53,967 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-06 23:22:53,968 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260306-1C8091-A
+2026-03-06 23:22:53,974 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:22:59,063 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:23:59,183 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:23:59,183 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:23:59,184 - EmailService - INFO - Using TLS: True
+2026-03-06 23:23:59,184 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:23:59,185 - EmailService - INFO - Preparing email message...
+2026-03-06 23:23:59,185 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-06 23:23:59,186 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260306-1C8091-A
+2026-03-06 23:23:59,198 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:24:01,481 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:24:32,573 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:24:32,574 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:24:32,575 - EmailService - INFO - Using TLS: True
+2026-03-06 23:24:32,576 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:24:32,576 - EmailService - INFO - Preparing email message...
+2026-03-06 23:24:32,577 - EmailService - INFO -   - To: maintenancesysteme05@gmail.com
+2026-03-06 23:24:32,578 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260306-1C8091-A
+2026-03-06 23:24:32,612 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:24:34,249 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:24:34,264 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:24:34,265 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:24:34,266 - EmailService - INFO - Using TLS: True
+2026-03-06 23:24:34,268 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:24:34,269 - EmailService - INFO - Preparing email message...
+2026-03-06 23:24:34,269 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-06 23:24:34,270 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260306-1C8091-A
+2026-03-06 23:24:34,292 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:24:35,879 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:25:35,978 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:25:35,978 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:25:35,979 - EmailService - INFO - Using TLS: True
+2026-03-06 23:25:35,979 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:25:35,980 - EmailService - INFO - Preparing email message...
+2026-03-06 23:25:35,980 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-06 23:25:35,981 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260306-1C8091-A
+2026-03-06 23:25:35,991 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:25:37,683 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:26:37,397 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:26:37,398 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:26:37,398 - EmailService - INFO - Using TLS: True
+2026-03-06 23:26:37,399 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:26:37,399 - EmailService - INFO - Preparing email message...
+2026-03-06 23:26:37,400 - EmailService - INFO -   - To: maintenancesysteme05@gmail.com
+2026-03-06 23:26:37,401 - EmailService - INFO -   - Subject: Demand REJECTED by Stock Agent: DEM-20260306-1C8091-A
+2026-03-06 23:26:37,441 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:26:39,231 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:30:18,746 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:30:18,748 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:30:18,750 - EmailService - INFO - Using TLS: True
+2026-03-06 23:30:18,751 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:30:18,752 - EmailService - INFO - Preparing email message...
+2026-03-06 23:30:18,762 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-06 23:30:18,764 - EmailService - INFO -   - Subject: Approval Required: 2 Spare Parts Demands
+2026-03-06 23:30:18,818 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:30:20,573 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:31:15,284 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:31:15,285 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:31:15,285 - EmailService - INFO - Using TLS: True
+2026-03-06 23:31:15,286 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:31:15,287 - EmailService - INFO - Preparing email message...
+2026-03-06 23:31:15,288 - EmailService - INFO -   - To: bentouatighaith@gmail.com
+2026-03-06 23:31:15,289 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260306-A270C3-A
+2026-03-06 23:31:15,311 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:31:17,167 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:31:17,177 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:31:17,178 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:31:17,179 - EmailService - INFO - Using TLS: True
+2026-03-06 23:31:17,180 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:31:17,187 - EmailService - INFO - Preparing email message...
+2026-03-06 23:31:17,188 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-06 23:31:17,189 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260306-A270C3-A
+2026-03-06 23:31:17,216 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:31:19,601 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:32:19,689 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:32:19,690 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:32:19,690 - EmailService - INFO - Using TLS: True
+2026-03-06 23:32:19,691 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:32:19,692 - EmailService - INFO - Preparing email message...
+2026-03-06 23:32:19,692 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-06 23:32:19,693 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260306-A270C3-A
+2026-03-06 23:32:19,720 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:32:21,446 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-06 23:32:53,095 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-06 23:32:53,096 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-06 23:32:53,096 - EmailService - INFO - Using TLS: True
+2026-03-06 23:32:53,097 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-06 23:32:53,097 - EmailService - INFO - Preparing email message...
+2026-03-06 23:32:53,098 - EmailService - INFO -   - To: bentouatighaith@gmail.com
+2026-03-06 23:32:53,099 - EmailService - INFO -   - Subject: Parts Ready for Pickup: Demand DEM-20260306-A270C3-A
+2026-03-06 23:32:53,124 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-06 23:32:54,857 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 10:55:59,842 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 10:55:59,844 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 10:55:59,845 - EmailService - INFO - Using TLS: True
+2026-03-09 10:55:59,846 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 10:55:59,847 - EmailService - INFO - Preparing email message...
+2026-03-09 10:55:59,848 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-09 10:55:59,849 - EmailService - INFO -   - Subject: Approval Required: 2 Spare Parts Demands
+2026-03-09 10:56:00,370 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 10:56:12,419 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 10:56:12,425 - EmailService - ERROR - Error type: gaierror
+2026-03-09 10:56:12,434 - EmailService - ERROR - Error message: [Errno 11001] getaddrinfo failed
+2026-03-09 10:56:12,437 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 127, in __enter__
+    self.host = self.configure_host()
+                ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 144, in configure_host
+    host = smtplib.SMTP(self.mail.server, self.mail.port)
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 262, in __init__
+    (code, msg) = self.connect(host, port)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 348, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 319, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                                    self.source_address)
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 846, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+2026-03-09 10:57:12,863 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 10:57:12,865 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 10:57:12,865 - EmailService - INFO - Using TLS: True
+2026-03-09 10:57:12,867 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 10:57:12,868 - EmailService - INFO - Preparing email message...
+2026-03-09 10:57:12,883 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-09 10:57:12,886 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260309-7C7A23-A
+2026-03-09 10:57:12,933 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 10:57:15,542 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 10:58:15,778 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 10:58:15,794 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 10:58:15,796 - EmailService - INFO - Using TLS: True
+2026-03-09 10:58:15,798 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 10:58:15,800 - EmailService - INFO - Preparing email message...
+2026-03-09 10:58:15,804 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-09 10:58:15,806 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260309-7C7A23-A
+2026-03-09 10:58:15,830 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 10:58:18,197 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 10:59:18,346 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 10:59:18,349 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 10:59:18,350 - EmailService - INFO - Using TLS: True
+2026-03-09 10:59:18,351 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 10:59:18,354 - EmailService - INFO - Preparing email message...
+2026-03-09 10:59:18,356 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-09 10:59:18,373 - EmailService - INFO -   - Subject: Approval Required: Spare Parts Demand DEM-20260309-7C7A23-A
+2026-03-09 10:59:18,428 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 10:59:21,215 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 10:59:38,244 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 10:59:38,245 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 10:59:38,246 - EmailService - INFO - Using TLS: True
+2026-03-09 10:59:38,247 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 10:59:38,248 - EmailService - INFO - Preparing email message...
+2026-03-09 10:59:38,248 - EmailService - INFO -   - To: test@test.test
+2026-03-09 10:59:38,249 - EmailService - INFO -   - Subject: Demand APPROVED: DEM-20260309-7C7A23-A
+2026-03-09 10:59:38,271 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 10:59:40,655 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 10:59:40,676 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 10:59:40,677 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 10:59:40,678 - EmailService - INFO - Using TLS: True
+2026-03-09 10:59:40,679 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 10:59:40,680 - EmailService - INFO - Preparing email message...
+2026-03-09 10:59:40,681 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 10:59:40,682 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 10:59:40,706 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 10:59:42,994 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 11:00:43,213 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:00:43,215 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:00:43,216 - EmailService - INFO - Using TLS: True
+2026-03-09 11:00:43,217 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:00:43,221 - EmailService - INFO - Preparing email message...
+2026-03-09 11:00:43,224 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:00:43,225 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:00:43,279 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:00:46,070 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 11:01:46,316 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:01:46,317 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:01:46,319 - EmailService - INFO - Using TLS: True
+2026-03-09 11:01:46,320 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:01:46,321 - EmailService - INFO - Preparing email message...
+2026-03-09 11:01:46,323 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:01:46,325 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:01:46,339 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:02:15,436 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 11:02:15,453 - EmailService - ERROR - Error type: SMTPServerDisconnected
+2026-03-09 11:02:15,470 - EmailService - ERROR - Error message: please run connect() first
+2026-03-09 11:02:15,483 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 405, in getreply
+    line = self.file.readline(_MAXLINE + 1)
+  File "C:\Program Files\Python314\Lib\socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Program Files\Python314\Lib\ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+ConnectionAbortedError: [WinError 10053] Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 540, in send
+    message.send(connection)
+    ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 482, in send
+    connection.send(self)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 177, in send
+    self.host.sendmail(
+    ~~~~~~~~~~~~~~~~~~^
+        sanitize_address(envelope_from or message.sender),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        message.rcpt_options,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 903, in sendmail
+    (code, resp) = self.data(msg)
+                   ~~~~~~~~~^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 587, in data
+    (code, msg) = self.getreply()
+                  ~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 408, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed: "
+                                 + str(e))
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed: [WinError 10053] Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 136, in __exit__
+    self.host.quit()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 1005, in quit
+    res = self.docmd("quit")
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 438, in docmd
+    self.putcmd(cmd, args)
+    ~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 385, in putcmd
+    self.send(f'{s}{CRLF}')
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 372, in send
+    raise SMTPServerDisconnected('please run connect() first')
+smtplib.SMTPServerDisconnected: please run connect() first
+2026-03-09 11:03:15,933 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:03:15,934 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:03:15,943 - EmailService - INFO - Using TLS: True
+2026-03-09 11:03:15,946 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:03:15,947 - EmailService - INFO - Preparing email message...
+2026-03-09 11:03:15,955 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:03:15,956 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:03:16,009 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:03:18,855 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 11:04:19,018 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:04:19,019 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:04:19,019 - EmailService - INFO - Using TLS: True
+2026-03-09 11:04:19,019 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:04:19,020 - EmailService - INFO - Preparing email message...
+2026-03-09 11:04:19,020 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:04:19,020 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:04:19,046 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:04:21,674 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 11:05:21,838 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:05:21,838 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:05:21,838 - EmailService - INFO - Using TLS: True
+2026-03-09 11:05:21,839 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:05:21,839 - EmailService - INFO - Preparing email message...
+2026-03-09 11:05:21,840 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:05:21,840 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:05:21,846 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:05:24,965 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 11:06:25,022 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:06:25,022 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:06:25,023 - EmailService - INFO - Using TLS: True
+2026-03-09 11:06:25,023 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:06:25,023 - EmailService - INFO - Preparing email message...
+2026-03-09 11:06:25,023 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:06:25,024 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:06:25,035 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:07:30,031 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 11:07:30,032 - EmailService - ERROR - Error type: SMTPServerDisconnected
+2026-03-09 11:07:30,033 - EmailService - ERROR - Error message: Connection unexpectedly closed: [WinError 10054] Une connexion existante a dû être fermée par l’hôte distant
+2026-03-09 11:07:30,033 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 405, in getreply
+    line = self.file.readline(_MAXLINE + 1)
+  File "C:\Program Files\Python314\Lib\socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [WinError 10054] Une connexion existante a dû être fermée par l’hôte distant
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 127, in __enter__
+    self.host = self.configure_host()
+                ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 144, in configure_host
+    host = smtplib.SMTP(self.mail.server, self.mail.port)
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 262, in __init__
+    (code, msg) = self.connect(host, port)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 350, in connect
+    (code, msg) = self.getreply()
+                  ~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 408, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed: "
+                                 + str(e))
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed: [WinError 10054] Une connexion existante a dû être fermée par l’hôte distant
+2026-03-09 11:08:30,189 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:08:30,189 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:08:30,190 - EmailService - INFO - Using TLS: True
+2026-03-09 11:08:30,190 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:08:30,194 - EmailService - INFO - Preparing email message...
+2026-03-09 11:08:30,197 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:08:30,198 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:08:30,218 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:08:41,366 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 11:08:41,367 - EmailService - ERROR - Error type: gaierror
+2026-03-09 11:08:41,368 - EmailService - ERROR - Error message: [Errno 11001] getaddrinfo failed
+2026-03-09 11:08:41,368 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 127, in __enter__
+    self.host = self.configure_host()
+                ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 144, in configure_host
+    host = smtplib.SMTP(self.mail.server, self.mail.port)
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 262, in __init__
+    (code, msg) = self.connect(host, port)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 348, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 319, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                                    self.source_address)
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 846, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+2026-03-09 11:09:41,500 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:09:41,503 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:09:41,504 - EmailService - INFO - Using TLS: True
+2026-03-09 11:09:41,505 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:09:41,510 - EmailService - INFO - Preparing email message...
+2026-03-09 11:09:41,512 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:09:41,513 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:09:41,544 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:09:52,699 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 11:09:52,699 - EmailService - ERROR - Error type: gaierror
+2026-03-09 11:09:52,700 - EmailService - ERROR - Error message: [Errno 11001] getaddrinfo failed
+2026-03-09 11:09:52,700 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 127, in __enter__
+    self.host = self.configure_host()
+                ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 144, in configure_host
+    host = smtplib.SMTP(self.mail.server, self.mail.port)
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 262, in __init__
+    (code, msg) = self.connect(host, port)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 348, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 319, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                                    self.source_address)
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 846, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+2026-03-09 11:12:01,524 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:12:01,525 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:12:01,526 - EmailService - INFO - Using TLS: True
+2026-03-09 11:12:01,527 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:12:01,529 - EmailService - INFO - Preparing email message...
+2026-03-09 11:12:01,533 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:12:01,533 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:12:01,551 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:12:22,660 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 11:12:22,661 - EmailService - ERROR - Error type: TimeoutError
+2026-03-09 11:12:22,662 - EmailService - ERROR - Error message: [WinError 10060] Une tentative de connexion a échoué car le parti connecté n’a pas répondu convenablement au-delà d’une certaine durée ou une connexion établie a échoué car l’hôte de connexion n’a pas répondu
+2026-03-09 11:12:22,663 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 127, in __enter__
+    self.host = self.configure_host()
+                ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 144, in configure_host
+    host = smtplib.SMTP(self.mail.server, self.mail.port)
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 262, in __init__
+    (code, msg) = self.connect(host, port)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 348, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 319, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                                    self.source_address)
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 870, in create_connection
+    raise exceptions[0]
+  File "C:\Program Files\Python314\Lib\socket.py", line 855, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: [WinError 10060] Une tentative de connexion a échoué car le parti connecté n’a pas répondu convenablement au-delà d’une certaine durée ou une connexion établie a échoué car l’hôte de connexion n’a pas répondu
+2026-03-09 11:13:22,925 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:13:22,926 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:13:22,927 - EmailService - INFO - Using TLS: True
+2026-03-09 11:13:22,928 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:13:22,928 - EmailService - INFO - Preparing email message...
+2026-03-09 11:13:22,929 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:13:22,930 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:13:22,939 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:13:27,034 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 11:14:27,215 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:14:27,216 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:14:27,231 - EmailService - INFO - Using TLS: True
+2026-03-09 11:14:27,232 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:14:27,233 - EmailService - INFO - Preparing email message...
+2026-03-09 11:14:27,235 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:14:27,238 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:14:27,263 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:21:06,609 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 11:21:06,628 - EmailService - ERROR - Error type: SMTPServerDisconnected
+2026-03-09 11:21:06,694 - EmailService - ERROR - Error message: Connection unexpectedly closed: [WinError 10053] Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte
+2026-03-09 11:21:06,704 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 405, in getreply
+    line = self.file.readline(_MAXLINE + 1)
+  File "C:\Program Files\Python314\Lib\socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 127, in __enter__
+    self.host = self.configure_host()
+                ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 149, in configure_host
+    host.starttls()
+    ~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 781, in starttls
+    self.ehlo_or_helo_if_needed()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 618, in ehlo_or_helo_if_needed
+    if not (200 <= self.ehlo()[0] <= 299):
+                   ~~~~~~~~~^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 459, in ehlo
+    (code, msg) = self.getreply()
+                  ~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 408, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed: "
+                                 + str(e))
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed: [WinError 10053] Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte
+2026-03-09 11:22:06,964 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:22:06,965 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:22:06,966 - EmailService - INFO - Using TLS: True
+2026-03-09 11:22:06,967 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:22:06,970 - EmailService - INFO - Preparing email message...
+2026-03-09 11:22:06,972 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:22:06,974 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:22:07,003 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:22:18,392 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 11:22:18,393 - EmailService - ERROR - Error type: gaierror
+2026-03-09 11:22:18,393 - EmailService - ERROR - Error message: [Errno 11001] getaddrinfo failed
+2026-03-09 11:22:18,394 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 127, in __enter__
+    self.host = self.configure_host()
+                ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 144, in configure_host
+    host = smtplib.SMTP(self.mail.server, self.mail.port)
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 262, in __init__
+    (code, msg) = self.connect(host, port)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 348, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 319, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                                    self.source_address)
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 846, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+2026-03-09 11:23:18,623 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:23:18,624 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:23:18,626 - EmailService - INFO - Using TLS: True
+2026-03-09 11:23:18,627 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:23:18,629 - EmailService - INFO - Preparing email message...
+2026-03-09 11:23:18,632 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:23:18,634 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:23:18,670 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:23:51,104 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 11:23:51,105 - EmailService - ERROR - Error type: TimeoutError
+2026-03-09 11:23:51,106 - EmailService - ERROR - Error message: [WinError 10060] Une tentative de connexion a échoué car le parti connecté n’a pas répondu convenablement au-delà d’une certaine durée ou une connexion établie a échoué car l’hôte de connexion n’a pas répondu
+2026-03-09 11:23:51,107 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 127, in __enter__
+    self.host = self.configure_host()
+                ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 144, in configure_host
+    host = smtplib.SMTP(self.mail.server, self.mail.port)
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 262, in __init__
+    (code, msg) = self.connect(host, port)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 348, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 319, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                                    self.source_address)
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 870, in create_connection
+    raise exceptions[0]
+  File "C:\Program Files\Python314\Lib\socket.py", line 855, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: [WinError 10060] Une tentative de connexion a échoué car le parti connecté n’a pas répondu convenablement au-delà d’une certaine durée ou une connexion établie a échoué car l’hôte de connexion n’a pas répondu
+2026-03-09 11:33:25,891 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:33:25,892 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:33:25,893 - EmailService - INFO - Using TLS: True
+2026-03-09 11:33:25,894 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:33:25,895 - EmailService - INFO - Preparing email message...
+2026-03-09 11:33:25,896 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 11:33:25,897 - EmailService - INFO -   - Subject: Stock Allocation Needed: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:33:25,920 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:33:37,257 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 11:33:37,261 - EmailService - ERROR - Error type: gaierror
+2026-03-09 11:33:37,262 - EmailService - ERROR - Error message: [Errno 11001] getaddrinfo failed
+2026-03-09 11:33:37,263 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 127, in __enter__
+    self.host = self.configure_host()
+                ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 144, in configure_host
+    host = smtplib.SMTP(self.mail.server, self.mail.port)
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 262, in __init__
+    (code, msg) = self.connect(host, port)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 348, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 319, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                                    self.source_address)
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 846, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+2026-03-09 11:33:52,026 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 11:33:52,027 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 11:33:52,028 - EmailService - INFO - Using TLS: True
+2026-03-09 11:33:52,029 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 11:33:52,029 - EmailService - INFO - Preparing email message...
+2026-03-09 11:33:52,030 - EmailService - INFO -   - To: test@test.test
+2026-03-09 11:33:52,031 - EmailService - INFO -   - Subject: Parts Ready for Pickup: Demand DEM-20260309-7C7A23-A
+2026-03-09 11:33:52,056 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 11:34:03,393 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 11:34:03,393 - EmailService - ERROR - Error type: gaierror
+2026-03-09 11:34:03,394 - EmailService - ERROR - Error message: [Errno 11001] getaddrinfo failed
+2026-03-09 11:34:03,395 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 127, in __enter__
+    self.host = self.configure_host()
+                ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 144, in configure_host
+    host = smtplib.SMTP(self.mail.server, self.mail.port)
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 262, in __init__
+    (code, msg) = self.connect(host, port)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 348, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\smtplib.py", line 319, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                                    self.source_address)
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 846, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+2026-03-09 13:15:13,905 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:15:13,906 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:15:13,907 - EmailService - INFO - Using TLS: True
+2026-03-09 13:15:13,908 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:15:13,908 - EmailService - INFO - Preparing email message...
+2026-03-09 13:15:13,908 - EmailService - INFO -   - To: test@test.test
+2026-03-09 13:15:13,909 - EmailService - INFO -   - Subject: Parts Ready for Pickup: Demand DEM-20260305-D849E6-A
+2026-03-09 13:15:14,226 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:15:14,226 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 13:15:14,226 - EmailService - ERROR - Error type: RuntimeError
+2026-03-09 13:15:14,227 - EmailService - ERROR - Error message: The current application was not configured with Flask-Mail
+2026-03-09 13:15:14,228 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 557, in connect
+    return Connection(app.extensions["mail"])
+                      ~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'mail'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 559, in connect
+    raise RuntimeError(
+        "The current application was not configured with Flask-Mail"
+    ) from err
+RuntimeError: The current application was not configured with Flask-Mail
+2026-03-09 13:16:28,762 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:16:28,762 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:16:28,763 - EmailService - INFO - Using TLS: True
+2026-03-09 13:16:28,763 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:16:28,764 - EmailService - INFO - Preparing email message...
+2026-03-09 13:16:28,764 - EmailService - INFO -   - To: test@test.test
+2026-03-09 13:16:28,764 - EmailService - INFO -   - Subject: Parts Ready for Pickup: Demand DEM-20260305-4E8BDB-A
+2026-03-09 13:16:28,782 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:16:28,783 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 13:16:28,784 - EmailService - ERROR - Error type: RuntimeError
+2026-03-09 13:16:28,784 - EmailService - ERROR - Error message: The current application was not configured with Flask-Mail
+2026-03-09 13:16:28,785 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 557, in connect
+    return Connection(app.extensions["mail"])
+                      ~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'mail'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 559, in connect
+    raise RuntimeError(
+        "The current application was not configured with Flask-Mail"
+    ) from err
+RuntimeError: The current application was not configured with Flask-Mail
+2026-03-09 13:25:59,871 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:25:59,871 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:25:59,872 - EmailService - INFO - Using TLS: True
+2026-03-09 13:25:59,872 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:25:59,873 - EmailService - INFO - Preparing email message...
+2026-03-09 13:25:59,873 - EmailService - INFO -   - To: boughanmiabyr@gmail.com
+2026-03-09 13:25:59,874 - EmailService - INFO -   - Subject: Low Stock Alert: Fusible 5*20 10AT
+2026-03-09 13:25:59,910 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:25:59,911 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 13:25:59,911 - EmailService - ERROR - Error type: RuntimeError
+2026-03-09 13:25:59,912 - EmailService - ERROR - Error message: The current application was not configured with Flask-Mail
+2026-03-09 13:25:59,913 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 557, in connect
+    return Connection(app.extensions["mail"])
+                      ~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'mail'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 559, in connect
+    raise RuntimeError(
+        "The current application was not configured with Flask-Mail"
+    ) from err
+RuntimeError: The current application was not configured with Flask-Mail
+2026-03-09 13:25:59,943 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:25:59,944 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:25:59,944 - EmailService - INFO - Using TLS: True
+2026-03-09 13:25:59,945 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:25:59,945 - EmailService - INFO - Preparing email message...
+2026-03-09 13:25:59,946 - EmailService - INFO -   - To: test@test.test
+2026-03-09 13:25:59,947 - EmailService - INFO -   - Subject: Parts Ready for Pickup: Demand DEM-20260305-996DE0-A
+2026-03-09 13:25:59,958 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:25:59,959 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 13:25:59,959 - EmailService - ERROR - Error type: RuntimeError
+2026-03-09 13:25:59,960 - EmailService - ERROR - Error message: The current application was not configured with Flask-Mail
+2026-03-09 13:25:59,961 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 557, in connect
+    return Connection(app.extensions["mail"])
+                      ~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'mail'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 559, in connect
+    raise RuntimeError(
+        "The current application was not configured with Flask-Mail"
+    ) from err
+RuntimeError: The current application was not configured with Flask-Mail
+2026-03-09 13:31:23,894 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:31:23,895 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:31:23,895 - EmailService - INFO - Using TLS: True
+2026-03-09 13:31:23,896 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:31:23,896 - EmailService - INFO - Preparing email message...
+2026-03-09 13:31:23,896 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:31:23,897 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:31:23,912 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:31:23,912 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 13:31:23,912 - EmailService - ERROR - Error type: RuntimeError
+2026-03-09 13:31:23,913 - EmailService - ERROR - Error message: The current application was not configured with Flask-Mail
+2026-03-09 13:31:23,914 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 557, in connect
+    return Connection(app.extensions["mail"])
+                      ~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'mail'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 559, in connect
+    raise RuntimeError(
+        "The current application was not configured with Flask-Mail"
+    ) from err
+RuntimeError: The current application was not configured with Flask-Mail
+2026-03-09 13:33:34,000 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:33:34,001 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:33:34,001 - EmailService - INFO - Using TLS: True
+2026-03-09 13:33:34,001 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:33:34,002 - EmailService - INFO - Preparing email message...
+2026-03-09 13:33:34,002 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:33:34,002 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:33:34,014 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:33:34,015 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 13:33:34,015 - EmailService - ERROR - Error type: RuntimeError
+2026-03-09 13:33:34,015 - EmailService - ERROR - Error message: The current application was not configured with Flask-Mail
+2026-03-09 13:33:34,016 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 557, in connect
+    return Connection(app.extensions["mail"])
+                      ~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'mail'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 559, in connect
+    raise RuntimeError(
+        "The current application was not configured with Flask-Mail"
+    ) from err
+RuntimeError: The current application was not configured with Flask-Mail
+2026-03-09 13:33:34,624 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:33:34,625 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:33:34,625 - EmailService - INFO - Using TLS: True
+2026-03-09 13:33:34,625 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:33:34,625 - EmailService - INFO - Preparing email message...
+2026-03-09 13:33:34,625 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:33:34,626 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:33:34,636 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:33:34,636 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 13:33:34,637 - EmailService - ERROR - Error type: RuntimeError
+2026-03-09 13:33:34,637 - EmailService - ERROR - Error message: The current application was not configured with Flask-Mail
+2026-03-09 13:33:34,637 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 557, in connect
+    return Connection(app.extensions["mail"])
+                      ~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'mail'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 559, in connect
+    raise RuntimeError(
+        "The current application was not configured with Flask-Mail"
+    ) from err
+RuntimeError: The current application was not configured with Flask-Mail
+2026-03-09 13:34:06,115 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:34:06,116 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:34:06,116 - EmailService - INFO - Using TLS: True
+2026-03-09 13:34:06,116 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:34:06,117 - EmailService - INFO - Preparing email message...
+2026-03-09 13:34:06,117 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:34:06,117 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:34:06,120 - EmailService - INFO - Message object created successfully
+2026-03-09 13:34:06,121 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:34:06,121 - EmailService - ERROR - ========== EMAIL SEND FAILED ==========
+2026-03-09 13:34:06,122 - EmailService - ERROR - Error type: RuntimeError
+2026-03-09 13:34:06,122 - EmailService - ERROR - Error message: The current application was not configured with Flask-Mail
+2026-03-09 13:34:06,122 - EmailService - ERROR - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 557, in connect
+    return Connection(app.extensions["mail"])
+                      ~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'mail'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\Maintenance System\app\email_service.py", line 88, in send_email
+    mail.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 539, in send
+    with self.connect() as connection:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python314\site-packages\flask_mail\__init__.py", line 559, in connect
+    raise RuntimeError(
+        "The current application was not configured with Flask-Mail"
+    ) from err
+RuntimeError: The current application was not configured with Flask-Mail
+2026-03-09 13:34:19,300 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:34:19,301 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:34:19,303 - EmailService - INFO - Using TLS: True
+2026-03-09 13:34:19,303 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:34:19,304 - EmailService - INFO - Preparing email message...
+2026-03-09 13:34:19,304 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:34:19,304 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:34:19,307 - EmailService - INFO - Message object created successfully
+2026-03-09 13:34:19,308 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:34:22,068 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:37:03,613 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:37:03,613 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:37:03,614 - EmailService - INFO - Using TLS: True
+2026-03-09 13:37:03,614 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:37:03,615 - EmailService - INFO - Preparing email message...
+2026-03-09 13:37:03,615 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:37:03,616 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:37:03,623 - EmailService - INFO - Message object created successfully
+2026-03-09 13:37:03,624 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:37:05,503 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:37:05,504 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:37:05,504 - EmailService - INFO - Using TLS: True
+2026-03-09 13:37:05,504 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:37:05,504 - EmailService - INFO - Preparing email message...
+2026-03-09 13:37:05,504 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:37:05,504 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:37:05,507 - EmailService - INFO - Message object created successfully
+2026-03-09 13:37:05,507 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:37:07,933 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:37:10,370 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:37:10,371 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:37:10,371 - EmailService - INFO - Using TLS: True
+2026-03-09 13:37:10,371 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:37:10,372 - EmailService - INFO - Preparing email message...
+2026-03-09 13:37:10,372 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:37:10,372 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:37:10,375 - EmailService - INFO - Message object created successfully
+2026-03-09 13:37:10,375 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:37:12,717 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:37:14,293 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:37:14,294 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:37:14,294 - EmailService - INFO - Using TLS: True
+2026-03-09 13:37:14,294 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:37:14,295 - EmailService - INFO - Preparing email message...
+2026-03-09 13:37:14,295 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:37:14,296 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:37:14,299 - EmailService - INFO - Message object created successfully
+2026-03-09 13:37:14,299 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:37:16,280 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:37:16,281 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:37:16,281 - EmailService - INFO - Using TLS: True
+2026-03-09 13:37:16,281 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:37:16,281 - EmailService - INFO - Preparing email message...
+2026-03-09 13:37:16,282 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:37:16,282 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:37:16,285 - EmailService - INFO - Message object created successfully
+2026-03-09 13:37:16,285 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:37:18,614 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:37:20,120 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:37:20,121 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:37:20,121 - EmailService - INFO - Using TLS: True
+2026-03-09 13:37:20,122 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:37:20,122 - EmailService - INFO - Preparing email message...
+2026-03-09 13:37:20,122 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:37:20,123 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:37:20,128 - EmailService - INFO - Message object created successfully
+2026-03-09 13:37:20,129 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:37:22,263 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:37:39,775 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:37:39,776 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:37:39,776 - EmailService - INFO - Using TLS: True
+2026-03-09 13:37:39,777 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:37:39,777 - EmailService - INFO - Preparing email message...
+2026-03-09 13:37:39,777 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:37:39,777 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:37:39,778 - EmailService - INFO - Message object created successfully
+2026-03-09 13:37:39,779 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:37:40,396 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:37:40,397 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:37:40,397 - EmailService - INFO - Using TLS: True
+2026-03-09 13:37:40,397 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:37:40,397 - EmailService - INFO - Preparing email message...
+2026-03-09 13:37:40,398 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:37:40,398 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:37:40,400 - EmailService - INFO - Message object created successfully
+2026-03-09 13:37:40,401 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:37:41,939 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:37:42,735 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:39:02,521 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:39:02,522 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:39:02,522 - EmailService - INFO - Using TLS: True
+2026-03-09 13:39:02,522 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:39:02,522 - EmailService - INFO - Preparing email message...
+2026-03-09 13:39:02,522 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:39:02,523 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:39:02,530 - EmailService - INFO - Message object created successfully
+2026-03-09 13:39:02,531 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:39:04,645 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:39:10,606 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:39:10,606 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:39:10,607 - EmailService - INFO - Using TLS: True
+2026-03-09 13:39:10,607 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:39:10,608 - EmailService - INFO - Preparing email message...
+2026-03-09 13:39:10,608 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:39:10,608 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:39:10,612 - EmailService - INFO - Message object created successfully
+2026-03-09 13:39:10,612 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:39:12,763 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:40:06,619 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:40:06,619 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:40:06,620 - EmailService - INFO - Using TLS: True
+2026-03-09 13:40:06,620 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:40:06,621 - EmailService - INFO - Preparing email message...
+2026-03-09 13:40:06,621 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:40:06,621 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:40:06,627 - EmailService - INFO - Message object created successfully
+2026-03-09 13:40:06,628 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:40:08,618 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:40:08,619 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:40:08,619 - EmailService - INFO - Using TLS: True
+2026-03-09 13:40:08,619 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:40:08,620 - EmailService - INFO - Preparing email message...
+2026-03-09 13:40:08,621 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:40:08,621 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:40:08,624 - EmailService - INFO - Message object created successfully
+2026-03-09 13:40:08,624 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:40:10,898 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:45:14,613 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:45:14,614 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:45:14,614 - EmailService - INFO - Using TLS: True
+2026-03-09 13:45:14,614 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:45:14,615 - EmailService - INFO - Preparing email message...
+2026-03-09 13:45:14,615 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:45:14,616 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:45:14,620 - EmailService - INFO - Message object created successfully
+2026-03-09 13:45:14,620 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:45:15,315 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:45:15,316 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:45:15,316 - EmailService - INFO - Using TLS: True
+2026-03-09 13:45:15,317 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:45:15,317 - EmailService - INFO - Preparing email message...
+2026-03-09 13:45:15,318 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:45:15,318 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:45:15,322 - EmailService - INFO - Message object created successfully
+2026-03-09 13:45:15,322 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:45:16,800 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:45:17,570 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 13:46:27,923 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 13:46:27,925 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 13:46:27,925 - EmailService - INFO - Using TLS: True
+2026-03-09 13:46:27,925 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 13:46:27,926 - EmailService - INFO - Preparing email message...
+2026-03-09 13:46:27,926 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 13:46:27,926 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 13:46:27,930 - EmailService - INFO - Message object created successfully
+2026-03-09 13:46:27,931 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 13:46:31,498 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 19:36:34,289 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 19:36:34,290 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 19:36:34,291 - EmailService - INFO - Using TLS: True
+2026-03-09 19:36:34,291 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 19:36:34,292 - EmailService - INFO - Preparing email message...
+2026-03-09 19:36:34,293 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 19:36:34,293 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 19:36:34,304 - EmailService - INFO - Message object created successfully
+2026-03-09 19:36:34,305 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 19:36:36,302 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 19:37:48,968 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 19:37:48,969 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 19:37:48,970 - EmailService - INFO - Using TLS: True
+2026-03-09 19:37:48,970 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 19:37:48,971 - EmailService - INFO - Preparing email message...
+2026-03-09 19:37:48,972 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 19:37:48,973 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 19:37:48,975 - EmailService - INFO - Message object created successfully
+2026-03-09 19:37:48,976 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 19:37:51,174 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 22:34:11,844 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 22:34:11,847 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 22:34:11,848 - EmailService - INFO - Using TLS: True
+2026-03-09 22:34:11,848 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 22:34:11,848 - EmailService - INFO - Preparing email message...
+2026-03-09 22:34:11,848 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 22:34:11,849 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 22:34:11,851 - EmailService - INFO - Message object created successfully
+2026-03-09 22:34:11,852 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 22:34:12,560 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 22:34:12,561 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 22:34:12,561 - EmailService - INFO - Using TLS: True
+2026-03-09 22:34:12,561 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 22:34:12,561 - EmailService - INFO - Preparing email message...
+2026-03-09 22:34:12,562 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 22:34:12,562 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 22:34:12,565 - EmailService - INFO - Message object created successfully
+2026-03-09 22:34:12,565 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 22:34:13,937 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 22:34:14,543 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 22:52:39,114 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 22:52:39,115 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 22:52:39,115 - EmailService - INFO - Using TLS: True
+2026-03-09 22:52:39,116 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 22:52:39,117 - EmailService - INFO - Preparing email message...
+2026-03-09 22:52:39,117 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 22:52:39,117 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 22:52:39,125 - EmailService - INFO - Message object created successfully
+2026-03-09 22:52:39,126 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 22:52:39,859 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 22:52:39,860 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 22:52:39,860 - EmailService - INFO - Using TLS: True
+2026-03-09 22:52:39,860 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 22:52:39,861 - EmailService - INFO - Preparing email message...
+2026-03-09 22:52:39,861 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 22:52:39,861 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 22:52:39,863 - EmailService - INFO - Message object created successfully
+2026-03-09 22:52:39,864 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 22:52:42,532 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 22:52:42,875 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 22:56:09,483 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 22:56:09,484 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 22:56:09,484 - EmailService - INFO - Using TLS: True
+2026-03-09 22:56:09,484 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 22:56:09,485 - EmailService - INFO - Preparing email message...
+2026-03-09 22:56:09,485 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 22:56:09,486 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 22:56:09,489 - EmailService - INFO - Message object created successfully
+2026-03-09 22:56:09,489 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 22:56:12,591 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 22:58:14,130 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 22:58:14,131 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 22:58:14,131 - EmailService - INFO - Using TLS: True
+2026-03-09 22:58:14,131 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 22:58:14,132 - EmailService - INFO - Preparing email message...
+2026-03-09 22:58:14,132 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 22:58:14,132 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 22:58:14,135 - EmailService - INFO - Message object created successfully
+2026-03-09 22:58:14,135 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 22:58:14,820 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 22:58:14,821 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 22:58:14,822 - EmailService - INFO - Using TLS: True
+2026-03-09 22:58:14,822 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 22:58:14,822 - EmailService - INFO - Preparing email message...
+2026-03-09 22:58:14,823 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 22:58:14,823 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 22:58:14,826 - EmailService - INFO - Message object created successfully
+2026-03-09 22:58:14,826 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 22:58:16,089 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 22:58:16,953 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 22:59:42,545 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 22:59:42,546 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 22:59:42,546 - EmailService - INFO - Using TLS: True
+2026-03-09 22:59:42,547 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 22:59:42,547 - EmailService - INFO - Preparing email message...
+2026-03-09 22:59:42,547 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 22:59:42,548 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 22:59:42,551 - EmailService - INFO - Message object created successfully
+2026-03-09 22:59:42,552 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 22:59:45,043 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 22:59:54,703 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 22:59:54,704 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 22:59:54,704 - EmailService - INFO - Using TLS: True
+2026-03-09 22:59:54,705 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 22:59:54,705 - EmailService - INFO - Preparing email message...
+2026-03-09 22:59:54,705 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 22:59:54,706 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 22:59:54,709 - EmailService - INFO - Message object created successfully
+2026-03-09 22:59:54,709 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 22:59:56,917 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 23:00:01,890 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 23:00:01,890 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 23:00:01,891 - EmailService - INFO - Using TLS: True
+2026-03-09 23:00:01,891 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 23:00:01,891 - EmailService - INFO - Preparing email message...
+2026-03-09 23:00:01,891 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 23:00:01,891 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 23:00:01,894 - EmailService - INFO - Message object created successfully
+2026-03-09 23:00:01,895 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 23:00:04,466 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 23:00:09,350 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 23:00:09,351 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 23:00:09,351 - EmailService - INFO - Using TLS: True
+2026-03-09 23:00:09,351 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 23:00:09,351 - EmailService - INFO - Preparing email message...
+2026-03-09 23:00:09,352 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 23:00:09,352 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 23:00:09,356 - EmailService - INFO - Message object created successfully
+2026-03-09 23:00:09,357 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 23:00:13,347 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 23:04:29,920 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 23:04:29,921 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 23:04:29,921 - EmailService - INFO - Using TLS: True
+2026-03-09 23:04:29,921 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 23:04:29,921 - EmailService - INFO - Preparing email message...
+2026-03-09 23:04:29,922 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 23:04:29,922 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 23:04:29,923 - EmailService - INFO - Message object created successfully
+2026-03-09 23:04:29,923 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 23:04:30,608 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 23:04:30,609 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 23:04:30,609 - EmailService - INFO - Using TLS: True
+2026-03-09 23:04:30,609 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 23:04:30,609 - EmailService - INFO - Preparing email message...
+2026-03-09 23:04:30,609 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 23:04:30,610 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 23:04:30,612 - EmailService - INFO - Message object created successfully
+2026-03-09 23:04:30,612 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 23:04:32,736 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 23:04:34,030 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 23:14:23,354 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 23:14:23,355 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 23:14:23,355 - EmailService - INFO - Using TLS: True
+2026-03-09 23:14:23,356 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 23:14:23,356 - EmailService - INFO - Preparing email message...
+2026-03-09 23:14:23,356 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 23:14:23,356 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 23:14:23,357 - EmailService - INFO - Message object created successfully
+2026-03-09 23:14:23,357 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 23:14:24,041 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 23:14:24,042 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 23:14:24,042 - EmailService - INFO - Using TLS: True
+2026-03-09 23:14:24,042 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 23:14:24,042 - EmailService - INFO - Preparing email message...
+2026-03-09 23:14:24,042 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 23:14:24,043 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 23:14:24,045 - EmailService - INFO - Message object created successfully
+2026-03-09 23:14:24,045 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 23:14:26,257 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 23:14:26,420 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 23:15:37,377 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 23:15:37,377 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 23:15:37,377 - EmailService - INFO - Using TLS: True
+2026-03-09 23:15:37,378 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 23:15:37,378 - EmailService - INFO - Preparing email message...
+2026-03-09 23:15:37,378 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 23:15:37,378 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 23:15:37,379 - EmailService - INFO - Message object created successfully
+2026-03-09 23:15:37,380 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 23:15:38,004 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 23:15:38,004 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 23:15:38,004 - EmailService - INFO - Using TLS: True
+2026-03-09 23:15:38,004 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 23:15:38,005 - EmailService - INFO - Preparing email message...
+2026-03-09 23:15:38,005 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 23:15:38,005 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 23:15:38,008 - EmailService - INFO - Message object created successfully
+2026-03-09 23:15:38,008 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 23:15:47,432 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 23:15:48,236 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 23:18:13,885 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-09 23:18:13,886 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-09 23:18:13,886 - EmailService - INFO - Using TLS: True
+2026-03-09 23:18:13,886 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-09 23:18:13,887 - EmailService - INFO - Preparing email message...
+2026-03-09 23:18:13,887 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-09 23:18:13,887 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-09 23:18:13,890 - EmailService - INFO - Message object created successfully
+2026-03-09 23:18:13,891 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-09 23:18:17,471 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-09 23:18:19,933 - EmailService - INFO - Critical stock alert emails are disabled by configuration; skipping email.
+2026-03-10 09:17:56,037 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 09:17:56,039 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 09:17:56,039 - EmailService - INFO - Using TLS: True
+2026-03-10 09:17:56,039 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 09:17:56,040 - EmailService - INFO - Preparing email message...
+2026-03-10 09:17:56,040 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-10 09:17:56,040 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 09:17:56,050 - EmailService - INFO - Message object created successfully
+2026-03-10 09:17:56,050 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 09:17:58,848 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 09:20:06,608 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 09:20:06,609 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 09:20:06,609 - EmailService - INFO - Using TLS: True
+2026-03-10 09:20:06,610 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 09:20:06,610 - EmailService - INFO - Preparing email message...
+2026-03-10 09:20:06,610 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-10 09:20:06,610 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 09:20:06,618 - EmailService - INFO - Message object created successfully
+2026-03-10 09:20:06,618 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 09:20:08,888 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 09:20:42,054 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 09:20:42,054 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 09:20:42,055 - EmailService - INFO - Using TLS: True
+2026-03-10 09:20:42,055 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 09:20:42,055 - EmailService - INFO - Preparing email message...
+2026-03-10 09:20:42,055 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-10 09:20:42,055 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 09:20:42,056 - EmailService - INFO - Message object created successfully
+2026-03-10 09:20:42,057 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 09:20:43,652 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 09:20:43,652 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 09:20:43,653 - EmailService - INFO - Using TLS: True
+2026-03-10 09:20:43,653 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 09:20:43,653 - EmailService - INFO - Preparing email message...
+2026-03-10 09:20:43,654 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-10 09:20:43,654 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 09:20:43,661 - EmailService - INFO - Message object created successfully
+2026-03-10 09:20:43,661 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 09:20:44,460 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 09:20:46,275 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 09:22:16,254 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 09:22:16,254 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 09:22:16,255 - EmailService - INFO - Using TLS: True
+2026-03-10 09:22:16,255 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 09:22:16,255 - EmailService - INFO - Preparing email message...
+2026-03-10 09:22:16,256 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-10 09:22:16,256 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 09:22:16,257 - EmailService - INFO - Message object created successfully
+2026-03-10 09:22:16,257 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 09:22:17,897 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 09:22:17,898 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 09:22:17,899 - EmailService - INFO - Using TLS: True
+2026-03-10 09:22:17,899 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 09:22:17,899 - EmailService - INFO - Preparing email message...
+2026-03-10 09:22:17,900 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-10 09:22:17,900 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 09:22:17,905 - EmailService - INFO - Message object created successfully
+2026-03-10 09:22:17,906 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 09:22:18,884 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 09:22:20,492 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 09:24:22,813 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 09:24:22,814 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 09:24:22,814 - EmailService - INFO - Using TLS: True
+2026-03-10 09:24:22,814 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 09:24:22,815 - EmailService - INFO - Preparing email message...
+2026-03-10 09:24:22,815 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-10 09:24:22,815 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 09:24:22,819 - EmailService - INFO - Message object created successfully
+2026-03-10 09:24:22,820 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 09:24:25,290 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 09:39:59,429 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 09:39:59,430 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 09:39:59,431 - EmailService - INFO - Using TLS: True
+2026-03-10 09:39:59,433 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 09:39:59,433 - EmailService - INFO - Preparing email message...
+2026-03-10 09:39:59,435 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-10 09:39:59,436 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 09:39:59,439 - EmailService - INFO - Message object created successfully
+2026-03-10 09:39:59,440 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 09:40:01,899 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 09:42:05,827 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 09:42:05,828 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 09:42:05,829 - EmailService - INFO - Using TLS: True
+2026-03-10 09:42:05,830 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 09:42:05,832 - EmailService - INFO - Preparing email message...
+2026-03-10 09:42:05,833 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-10 09:42:05,834 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 09:42:05,837 - EmailService - INFO - Message object created successfully
+2026-03-10 09:42:05,838 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 09:42:08,183 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 10:05:01,672 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 10:05:01,673 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 10:05:01,674 - EmailService - INFO - Using TLS: True
+2026-03-10 10:05:01,675 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 10:05:01,676 - EmailService - INFO - Preparing email message...
+2026-03-10 10:05:01,679 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-10 10:05:01,679 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 10:05:01,702 - EmailService - INFO - Message object created successfully
+2026-03-10 10:05:01,703 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 10:05:04,199 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 10:10:19,908 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 10:10:19,910 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 10:10:19,911 - EmailService - INFO - Using TLS: True
+2026-03-10 10:10:19,911 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 10:10:19,911 - EmailService - INFO - Preparing email message...
+2026-03-10 10:10:19,912 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-10 10:10:19,912 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 10:10:19,913 - EmailService - INFO - Message object created successfully
+2026-03-10 10:10:19,913 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 10:10:22,051 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 10:18:16,868 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 10:18:16,868 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 10:18:16,869 - EmailService - INFO - Using TLS: True
+2026-03-10 10:18:16,869 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 10:18:16,869 - EmailService - INFO - Preparing email message...
+2026-03-10 10:18:16,869 - EmailService - INFO -   - To: dabboussiarij@gmail.com
+2026-03-10 10:18:16,869 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 10:18:16,875 - EmailService - INFO - Message object created successfully
+2026-03-10 10:18:16,875 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 10:18:19,261 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
+2026-03-10 10:20:22,426 - EmailService - INFO - ========== EMAIL SEND REQUEST STARTED ==========
+2026-03-10 10:20:22,428 - EmailService - INFO - Mail server: smtp.gmail.com:587
+2026-03-10 10:20:22,432 - EmailService - INFO - Using TLS: True
+2026-03-10 10:20:22,433 - EmailService - INFO - Username: maintenancesysteme05@gmail.com
+2026-03-10 10:20:22,436 - EmailService - INFO - Preparing email message...
+2026-03-10 10:20:22,440 - EmailService - INFO -   - To: dabboussiarij@gmail.com, boughanmiabyr@gmail.com
+2026-03-10 10:20:22,443 - EmailService - INFO -   - Subject: CRITICAL STOCK ALERT: Items at or below minimum
+2026-03-10 10:20:22,449 - EmailService - INFO - Message object created successfully
+2026-03-10 10:20:22,450 - EmailService - INFO - Attempting to send email via SMTP...
+2026-03-10 10:20:24,987 - EmailService - INFO - ========== EMAIL SEND COMPLETED ==========
